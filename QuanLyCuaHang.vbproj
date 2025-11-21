@@ -74,41 +74,13 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="FormHoaDon.Designer.vb">
-      <DependentUpon>FormHoaDon.vb</DependentUpon>
+    <Compile Include="FormHome.Designer.vb">
+      <DependentUpon>FormHome.vb</DependentUpon>
     </Compile>
-    <Compile Include="FormHoaDon.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormKhachHang.Designer.vb">
-      <DependentUpon>FormKhachHang.vb</DependentUpon>
-    </Compile>
-    <Compile Include="FormKhachHang.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormNhanVien.Designer.vb">
-      <DependentUpon>FormNhanVien.vb</DependentUpon>
-    </Compile>
-    <Compile Include="FormNhanVien.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormSanPham.Designer.vb">
-      <DependentUpon>FormSanPham.vb</DependentUpon>
-    </Compile>
-    <Compile Include="FormSanPham.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Home.Designer.vb">
-      <DependentUpon>Home.vb</DependentUpon>
-    </Compile>
-    <Compile Include="Home.vb">
+    <Compile Include="FormHome.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
-    <Compile Include="My Project\Application.Designer.vb">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Application.myapp</DependentUpon>
-    </Compile>
     <Compile Include="My Project\Resources.Designer.vb">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -145,11 +117,8 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="FormSanPham.resx">
-      <DependentUpon>FormSanPham.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Home.resx">
-      <DependentUpon>Home.vb</DependentUpon>
+    <EmbeddedResource Include="FormHome.resx">
+      <DependentUpon>FormHome.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
@@ -171,10 +140,8 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="DBconnect.vb" />
     <None Include="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>
-      <LastGenOutput>Application.Designer.vb</LastGenOutput>
     </None>
     <None Include="My Project\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
