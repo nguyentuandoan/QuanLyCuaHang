@@ -6,7 +6,7 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{5822F187-A98A-4BF7-B871-92AB585C54AD}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <StartupObject>QuanLyCuaHang.My.MyApplication</StartupObject>
+    <StartupObject>QuanLyCuaHang.FormLogin</StartupObject>
     <RootNamespace>QuanLyCuaHang</RootNamespace>
     <AssemblyName>QuanLyCuaHang</AssemblyName>
     <FileAlignment>512</FileAlignment>
@@ -74,10 +74,23 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DBConnect.vb" />
     <Compile Include="FormHome.Designer.vb">
       <DependentUpon>FormHome.vb</DependentUpon>
     </Compile>
     <Compile Include="FormHome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin.Designer.vb">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSanPham.Designer.vb">
+      <DependentUpon>FormSanPham.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormSanPham.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
@@ -91,52 +104,22 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
-    <Compile Include="UC_HoaDon.Designer.vb">
-      <DependentUpon>UC_HoaDon.vb</DependentUpon>
-    </Compile>
-    <Compile Include="UC_HoaDon.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UC_KhachHang.Designer.vb">
-      <DependentUpon>UC_KhachHang.vb</DependentUpon>
-    </Compile>
-    <Compile Include="UC_KhachHang.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UC_NhanVien.Designer.vb">
-      <DependentUpon>UC_NhanVien.vb</DependentUpon>
-    </Compile>
-    <Compile Include="UC_NhanVien.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UC_SanPham.Designer.vb">
-      <DependentUpon>UC_SanPham.vb</DependentUpon>
-    </Compile>
-    <Compile Include="UC_SanPham.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="FormHome.resx">
       <DependentUpon>FormHome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSanPham.resx">
+      <DependentUpon>FormSanPham.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.vb</LastGenOutput>
       <CustomToolNamespace>My.Resources</CustomToolNamespace>
       <SubType>Designer</SubType>
-    </EmbeddedResource>
-    <EmbeddedResource Include="UC_HoaDon.resx">
-      <DependentUpon>UC_HoaDon.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="UC_KhachHang.resx">
-      <DependentUpon>UC_KhachHang.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="UC_NhanVien.resx">
-      <DependentUpon>UC_NhanVien.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="UC_SanPham.resx">
-      <DependentUpon>UC_SanPham.vb</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
